@@ -43,6 +43,15 @@ function loadState() {
   return structuredClone(initial);
 }
 let state = loadState();
+try {
+  if (localStorage.getItem("taply-faucet-water") === "20") {
+    if (!state.claimed.includes("Rain Collector")) {
+      state = {...state, water:state.water+20, claimed:[...state.claimed,"Rain Collector"]};
+      localStorage.setItem(storageKey,JSON.stringify(state));
+    }
+    localStorage.removeItem("taply-faucet-water");
+  }
+} catch { /* Storage can be unavailable in preview mode. */ }
 let screen = "tanks", tank = "display", shop = "Fish", period = "Weekly";
 let parents = ["",""], hatch = "", breeding = false, drawing = false;
 let month = new Date(2026,10,15), selectedDay = 15;

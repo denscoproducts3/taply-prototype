@@ -13,3 +13,4 @@ dialog{color:var(--navy);margin:auto;border:0;border-radius:16px;background:var(
 @media(max-width:360px){header{gap:4px;padding-inline:7px}.resource{padding-inline:4px}.resource img{width:13px;height:13px}.menu{width:29px}.tabs{gap:4px}.fish-card{grid-template-columns:minmax(51px,.8fr) minmax(0,1.6fr) auto;gap:7px}.fish-card .button{padding-inline:8px}.inventory{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:440px){.game,header,nav{border-radius:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important}}
+.faucet-entry{display:block;padding:7px 12px;text-align:center;background:#355a72;color:#fff;font-size:11px;font-weight:700;text-decoration:none}
